@@ -1,0 +1,395 @@
+{
+  "images": {
+    "dubaiApartment": "https://images.unsplash.com/photo-1637747019989-fec01a8d70fa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NTEwMDV8MHwxfHNlYXJjaHwxfHxkdWJhaSUyMGx1eHVyeSUyMGFwYXJ0bWVudCUyMGludGVyaW9yfGVufDF8MHx8fDE3OTYwNjcxMjd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+    "villaExterior": "https://images.unsplash.com/photo-1743819455744-05417bf55cea?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NTEwMDV8MHwxfHNlYXJjaHwxfHxtb2Rlcm4lMjB2aWxsYSUyMGV4dGVyaW9yJTIwZHViYWl8ZW58MXwwfHx8MTc5NjA2NzEyOHww&ixlib=rb-4.1.0&q=80&w=1080",
+    "wallCrack": "https://images.unsplash.com/photo-1694415847950-973e7dcca94d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NTEwMDV8MHwxfHNlYXJjaHwxfHxhcGFydG1lbnQlMjB3YWxsJTIwY3JhY2slMjByZXBhaXJ8ZW58MXwwfHx8fDE3OTYwNjcxMzd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+    "bathroom": "https://images.unsplash.com/photo-1620626011761-996317b8d101?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NTEwMDV8MHwxfHNlYXJjaHwxfHxsdXh1cnklMjBiYXRocm9vbSUyMGluc3BlY3Rpb258ZW58MXwwfHx8MTc5NjA2NzEzM3ww&ixlib=rb-4.1.0&q=80&w=1080",
+    "office": "https://images.unsplash.com/photo-1780733065015-cecb37dc8cac?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NTEwMDV8MHwxfHNlYXJjaHwxfHxwcm9wZXJ0eSUyMG1hbmFnZXIlMjBvZmZpY2V8ZW58MXwwfHx8MTc5NjA2NzEyN3ww&ixlib=rb-4.1.0&q=80&w=1080",
+    "skyline": "https://images.unsplash.com/photo-1512453979798-5ea266f8880c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NTEwMDV8MHwxfHNlYXJjaHwxfHxkdWJhaSUyMHNreWxpbmUlMjByZWFsJTIwZXN0YXRlfGVufDF8MHx8fDE3OTYwNjcxMzR8MA&ixlib=rb-4.1.0&q=80&w=1080"
+  },
+  "accountTypes": [
+    { "id": "owner", "label": "Individual property owner" },
+    { "id": "landlord", "label": "Landlord" },
+    { "id": "manager", "label": "Property manager" },
+    { "id": "agency", "label": "Real estate agency" },
+    { "id": "admin", "label": "Administrator" }
+  ],
+  "demoUsers": [
+    {
+      "id": "user-admin",
+      "email": "admin@propertydoctor.ai",
+      "password": "demo123",
+      "displayName": "Maya Al Nuaimi",
+      "accountType": "admin",
+      "companyName": "Property Doctor AI",
+      "subscription": "business",
+      "isAdmin": true
+    },
+    {
+      "id": "user-manager",
+      "email": "manager@propertydoctor.ai",
+      "password": "demo123",
+      "displayName": "Omar Haddad",
+      "accountType": "manager",
+      "companyName": "Palm District Homes",
+      "subscription": "professional",
+      "isAdmin": false
+    },
+    {
+      "id": "user-owner",
+      "email": "owner@propertydoctor.ai",
+      "password": "demo123",
+      "displayName": "Sara Khan",
+      "accountType": "landlord",
+      "companyName": "Marina Private Portfolio",
+      "subscription": "basic",
+      "isAdmin": false
+    }
+  ],
+  "navigation": [
+    { "label": "Dashboard", "path": "/", "key": "dashboard" },
+    { "label": "Scan Property", "path": "/scan", "key": "scan" },
+    { "label": "AI Inspection", "path": "/inspection", "key": "inspection" },
+    { "label": "Property Reports", "path": "/reports", "key": "reports" },
+    { "label": "Repair Estimator", "path": "/estimator", "key": "estimator" },
+    { "label": "Property Appraisal", "path": "/appraisal", "key": "appraisal" },
+    { "label": "Property History", "path": "/history", "key": "history" },
+    { "label": "My Properties", "path": "/properties", "key": "properties" },
+    { "label": "Subscription & Billing", "path": "/billing", "key": "billing" },
+    { "label": "Settings", "path": "/settings", "key": "settings" }
+  ],
+  "pricingPlans": [
+    {
+      "id": "basic",
+      "name": "BASIC REPORT",
+      "price": 49,
+      "period": "per inspection",
+      "features": ["Single property condition report", "Demo AI defect detection", "AED repair range", "Printable report export"]
+    },
+    {
+      "id": "professional",
+      "name": "PROFESSIONAL REPORT",
+      "price": 149,
+      "period": "per inspection",
+      "features": ["Everything in Basic", "Before / after tracking", "Appraisal assistant", "Repair priority plan", "Shareable report summary"]
+    },
+    {
+      "id": "business",
+      "name": "BUSINESS PLAN",
+      "price": 499,
+      "period": "per month",
+      "features": ["Multi-property portfolio", "Team member records", "Admin analytics", "Pricing management", "Subscription statistics"]
+    }
+  ],
+  "properties": [
+    {
+      "id": "prop-marina",
+      "name": "Marina Gate Penthouse",
+      "location": "Dubai Marina",
+      "type": "Apartment",
+      "sizeSqft": 1840,
+      "rooms": 3,
+      "age": 6,
+      "ownerId": "user-manager",
+      "image": "https://images.unsplash.com/photo-1637747019989-fec01a8d70fa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NTEwMDV8MHwxfHNlYXJjaHwxfHxkdWJhaSUyMGx1eHVyeSUyMGFwYXJ0bWVudCUyMGludGVyaW9yfGVufDF8MHx8fDE3OTYwNjcxMjd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "latestConditionScore": 82,
+      "status": "Monitoring",
+      "inspectionIds": ["insp-marina-1", "insp-marina-2"]
+    },
+    {
+      "id": "prop-hills",
+      "name": "Emirates Hills Villa",
+      "location": "Emirates Hills",
+      "type": "Villa",
+      "sizeSqft": 5200,
+      "rooms": 6,
+      "age": 11,
+      "ownerId": "user-manager",
+      "image": "https://images.unsplash.com/photo-1743819455744-05417bf55cea?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NTEwMDV8MHwxfHNlYXJjaHwxfHxtb2Rlcm4lMjB2aWxsYSUyMGV4dGVyaW9yJTIwZHViaWF8ZW58MXwwfHx8MTc5NjA2NzEyOHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "latestConditionScore": 74,
+      "status": "Repair planned",
+      "inspectionIds": ["insp-hills-1"]
+    },
+    {
+      "id": "prop-downtown",
+      "name": "Downtown Boulevard Apartment",
+      "location": "Downtown Dubai",
+      "type": "Apartment",
+      "sizeSqft": 1260,
+      "rooms": 2,
+      "age": 8,
+      "ownerId": "user-owner",
+      "image": "https://images.unsplash.com/photo-1512453979798-5ea266f8880c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NTEwMDV8MHwxfHNlYXJjaHwxfHxkdWJhaSUyMHNreWxpbmUlMjByZWFsJTIwZXN0YXRlfGVufDF8MHx8fDE3OTYwNjcxMzR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "latestConditionScore": 88,
+      "status": "Healthy",
+      "inspectionIds": ["insp-downtown-1"]
+    }
+  ],
+  "inspections": [
+    {
+      "id": "insp-marina-1",
+      "propertyId": "prop-marina",
+      "propertyName": "Marina Gate Penthouse",
+      "location": "Dubai Marina",
+      "propertyType": "Apartment",
+      "sizeSqft": 1840,
+      "rooms": 3,
+      "age": 6,
+      "notes": "Pre-renewal tenancy inspection focusing on balcony sealant, living room walls, and master bath fixtures.",
+      "createdAt": "2025-02-14T09:30:00.000Z",
+      "conditionScore": 76,
+      "status": "Completed",
+      "demoMode": true,
+      "files": [
+        { "id": "file-marina-1", "name": "living-room.jpg", "type": "image/jpeg", "url": "https://images.unsplash.com/photo-1637747019989-fec01a8d70fa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NTEwMDV8MHwxfHNlYXJjaHwxfHxkdWJhaSUyMGx1eHVyeSUyMGFwYXJ0bWVudCUyMGludGVyaW9yfGVufDF8MHx8fDE3OTYwNjcxMjd8MA&ixlib=rb-4.1.0&q=80&w=1080", "kind": "image" },
+        { "id": "file-marina-2", "name": "bathroom.jpg", "type": "image/jpeg", "url": "https://images.unsplash.com/photo-1620626011761-996317b8d101?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NTEwMDV8MHwxfHNlYXJjaHwxfHxsdXh1cnklMjBiYXRocm9vbSUyMGluc3BlY3Rpb258ZW58MXwwfHx8MTc5NjA2NzEzM3ww&ixlib=rb-4.1.0&q=80&w=1080", "kind": "image" }
+      ],
+      "defects": [
+        {
+          "id": "def-marina-1",
+          "name": "Hairline wall cracking",
+          "severity": "Medium",
+          "confidence": 86,
+          "location": "Living room feature wall",
+          "image": "https://images.unsplash.com/photo-1694415847950-973e7dcca94d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NTEwMDV8MHwxfHNlYXJjaHwxfHxhcGFydG1lbnQlMjB3YWxsJTIwY3JhY2slMjByZXBhaXJ8ZW58MXwwfHx8fDE3OTYwNjcxMzd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "possibleCause": "Thermal movement or settlement in plaster layer.",
+          "underlyingIssue": "May indicate moisture or structural movement if widening is observed.",
+          "recommendedAction": "Patch, repaint, and recheck after 30 days.",
+          "repairStatus": "In progress",
+          "repairNote": "Contractor scheduled for skim coat.",
+          "targetDate": "2025-04-02",
+          "estimate": { "repairType": "Crack repair and paint blending", "materials": ["Filler compound", "Primer", "Low-VOC paint"], "labourCost": 900, "materialCost": 420, "minTotal": 1200, "maxTotal": 2100, "priority": "Medium" }
+        },
+        {
+          "id": "def-marina-2",
+          "name": "Bathroom grout deterioration",
+          "severity": "High",
+          "confidence": 91,
+          "location": "Master shower enclosure",
+          "image": "https://images.unsplash.com/photo-1620626011761-996317b8d101?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NTEwMDV8MHwxfHNlYXJjaHwxfHxsdXh1cnklMjBiYXRocm9vbSUyMGluc3BlY3Rpb258ZW58MXwwfHx8MTc5NjA2NzEzM3ww&ixlib=rb-4.1.0&q=80&w=1080",
+          "possibleCause": "Aging grout and frequent humidity exposure.",
+          "underlyingIssue": "Suspected waterproofing risk if moisture has entered substrate.",
+          "recommendedAction": "Re-grout shower zone and test silicone joints.",
+          "repairStatus": "Planned",
+          "repairNote": "",
+          "targetDate": "",
+          "estimate": { "repairType": "Re-grout and silicone reseal", "materials": ["Anti-mould grout", "Sanitary silicone", "Tile cleaner"], "labourCost": 1100, "materialCost": 520, "minTotal": 1500, "maxTotal": 2800, "priority": "High" }
+        }
+      ],
+      "summary": "Demonstration inspection indicates good overall presentation with two visible repair priorities. Moisture-sensitive bathroom areas should be addressed before lease renewal.",
+      "reportId": "report-marina-1"
+    },
+    {
+      "id": "insp-marina-2",
+      "propertyId": "prop-marina",
+      "propertyName": "Marina Gate Penthouse",
+      "location": "Dubai Marina",
+      "propertyType": "Apartment",
+      "sizeSqft": 1840,
+      "rooms": 3,
+      "age": 6,
+      "notes": "Follow-up after wall and grout repair work.",
+      "createdAt": "2025-03-20T11:00:00.000Z",
+      "conditionScore": 82,
+      "status": "Completed",
+      "demoMode": true,
+      "files": [
+        { "id": "file-marina-3", "name": "follow-up-living.jpg", "type": "image/jpeg", "url": "https://images.unsplash.com/photo-1637747019989-fec01a8d70fa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NTEwMDV8MHwxfHNlYXJjaHwxfHxkdWJhaSUyMGx1eHVyeSUyMGFwYXJ0bWVudCUyMGludGVyaW9yfGVufDF8MHx8fDE3OTYwNjcxMjd8MA&ixlib=rb-4.1.0&q=80&w=1080", "kind": "image" }
+      ],
+      "defects": [
+        {
+          "id": "def-marina-3",
+          "name": "Minor paint touch-up mismatch",
+          "severity": "Low",
+          "confidence": 79,
+          "location": "Living room corner",
+          "image": "https://images.unsplash.com/photo-1694415847950-973e7dcca94d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NTEwMDV8MHwxfHNlYXJjaHwxfHxhcGFydG1lbnQlMjB3YWxsJTIwY3JhY2slMjByZXBhaXJ8ZW58MXwwfHx8fDE3OTYwNjcxMzd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "possibleCause": "Paint batch difference after localised repair.",
+          "underlyingIssue": "No underlying issue suggested from visible demo output.",
+          "recommendedAction": "Blend paint across the full wall plane.",
+          "repairStatus": "Unresolved",
+          "repairNote": "",
+          "targetDate": "",
+          "estimate": { "repairType": "Paint blending", "materials": ["Interior paint", "Roller kit"], "labourCost": 450, "materialCost": 250, "minTotal": 650, "maxTotal": 1200, "priority": "Low" }
+        }
+      ],
+      "summary": "Follow-up demonstration output shows improvement from prior inspection with remaining cosmetic paint blending only.",
+      "reportId": "report-marina-2"
+    },
+    {
+      "id": "insp-hills-1",
+      "propertyId": "prop-hills",
+      "propertyName": "Emirates Hills Villa",
+      "location": "Emirates Hills",
+      "propertyType": "Villa",
+      "sizeSqft": 5200,
+      "rooms": 6,
+      "age": 11,
+      "notes": "Pre-acquisition scan of exterior, wet areas, and service rooms.",
+      "createdAt": "2025-03-06T13:20:00.000Z",
+      "conditionScore": 74,
+      "status": "Completed",
+      "demoMode": true,
+      "files": [
+        { "id": "file-hills-1", "name": "villa-exterior.jpg", "type": "image/jpeg", "url": "https://images.unsplash.com/photo-1743819455744-05417bf55cea?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NTEwMDV8MHwxfHNlYXJjaHwxfHxtb2Rlcm4lMjB2aWxsYSUyMGV4dGVyaW9yJTIwZHViaWF8ZW58MXwwfHx8MTc5NjA2NzEyOHww&ixlib=rb-4.1.0&q=80&w=1080", "kind": "image" }
+      ],
+      "defects": [
+        {
+          "id": "def-hills-1",
+          "name": "Exterior sealant fatigue",
+          "severity": "High",
+          "confidence": 84,
+          "location": "Upper balcony perimeter",
+          "image": "https://images.unsplash.com/photo-1743819455744-05417bf55cea?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NTEwMDV8MHwxfHNlYXJjaHwxfHxtb2Rlcm4lMjB2aWxsYSUyMGV4dGVyaW9yJTIwZHViaWF8ZW58MXwwfHx8MTc5NjA2NzEyOHww&ixlib=rb-4.1.0&q=80&w=1080",
+          "possibleCause": "UV exposure and natural movement at facade joints.",
+          "underlyingIssue": "Possible water ingress pathway in heavy rain if untreated.",
+          "recommendedAction": "Replace exterior sealant and inspect balcony waterproofing.",
+          "repairStatus": "Planned",
+          "repairNote": "Requires access equipment quote.",
+          "targetDate": "2025-04-15",
+          "estimate": { "repairType": "Facade sealant replacement", "materials": ["Weatherproof sealant", "Backer rod", "Primer"], "labourCost": 4300, "materialCost": 1800, "minTotal": 5900, "maxTotal": 9800, "priority": "High" }
+        },
+        {
+          "id": "def-hills-2",
+          "name": "Service room moisture staining",
+          "severity": "Critical",
+          "confidence": 88,
+          "location": "Water heater service cabinet",
+          "image": "https://images.unsplash.com/photo-1620626011761-996317b8d101?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NTEwMDV8MHwxfHNlYXJjaHwxfHxsdXh1cnklMjBiYXRocm9vbSUyMGluc3BlY3Rpb258ZW58MXwwfHx8MTc5NjA2NzEzM3ww&ixlib=rb-4.1.0&q=80&w=1080",
+          "possibleCause": "Condensation or small plumbing leak.",
+          "underlyingIssue": "Potential concealed leak and mould risk; certified inspection advised.",
+          "recommendedAction": "Moisture meter check and plumbing pressure test.",
+          "repairStatus": "Unresolved",
+          "repairNote": "",
+          "targetDate": "",
+          "estimate": { "repairType": "Leak trace and moisture remediation", "materials": ["Moisture barrier", "Sealant", "Replacement fittings"], "labourCost": 5200, "materialCost": 2300, "minTotal": 7200, "maxTotal": 14500, "priority": "Critical" }
+        }
+      ],
+      "summary": "Villa demonstration scan identifies higher priority envelope and moisture risks that should be professionally verified before acquisition decisions.",
+      "reportId": "report-hills-1"
+    },
+    {
+      "id": "insp-downtown-1",
+      "propertyId": "prop-downtown",
+      "propertyName": "Downtown Boulevard Apartment",
+      "location": "Downtown Dubai",
+      "propertyType": "Apartment",
+      "sizeSqft": 1260,
+      "rooms": 2,
+      "age": 8,
+      "notes": "Routine landlord portfolio review.",
+      "createdAt": "2025-03-16T08:45:00.000Z",
+      "conditionScore": 88,
+      "status": "Completed",
+      "demoMode": true,
+      "files": [
+        { "id": "file-downtown-1", "name": "skyline-unit.jpg", "type": "image/jpeg", "url": "https://images.unsplash.com/photo-1512453979798-5ea266f8880c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NTEwMDV8MHwxfHNlYXJjaHwxfHxkdWJhaSUyMHNreWxpbmUlMjByZWFsJTIwZXN0YXRlfGVufDF8MHx8fDE3OTYwNjcxMzR8MA&ixlib=rb-4.1.0&q=80&w=1080", "kind": "image" }
+      ],
+      "defects": [
+        {
+          "id": "def-downtown-1",
+          "name": "Loose cabinet hinge",
+          "severity": "Low",
+          "confidence": 76,
+          "location": "Kitchen base cabinet",
+          "image": "https://images.unsplash.com/photo-1637747019989-fec01a8d70fa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NTEwMDV8MHwxfHNlYXJjaHwxfHxkdWJhaSUyMGx1eHVyeSUyMGFwYXJ0bWVudCUyMGludGVyaW9yfGVufDF8MHx8fDE3OTYwNjcxMjd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "possibleCause": "Normal wear to hinge screws.",
+          "underlyingIssue": "No underlying issue suggested from visible demo output.",
+          "recommendedAction": "Tighten hinge and replace screw anchors if necessary.",
+          "repairStatus": "Completed",
+          "repairNote": "Completed by building handyman.",
+          "targetDate": "2025-03-18",
+          "estimate": { "repairType": "Minor carpentry adjustment", "materials": ["Cabinet screws", "Hinge plate"], "labourCost": 180, "materialCost": 70, "minTotal": 220, "maxTotal": 450, "priority": "Low" }
+        }
+      ],
+      "summary": "Apartment appears visually healthy with only minor maintenance noted in demonstration output.",
+      "reportId": "report-downtown-1"
+    }
+  ],
+  "defectTemplates": [
+    {
+      "name": "Hairline wall cracking",
+      "severity": "Medium",
+      "confidence": 86,
+      "location": "Interior wall surface",
+      "imageKey": "wallCrack",
+      "possibleCause": "Thermal movement, plaster shrinkage, or minor settlement.",
+      "underlyingIssue": "Could indicate moisture or structural movement if cracks widen.",
+      "recommendedAction": "Document width, patch and paint, then monitor after 30 days.",
+      "estimate": { "repairType": "Crack repair and repaint", "materials": ["Filler compound", "Primer", "Interior paint"], "labourCost": 900, "materialCost": 420, "minTotal": 1200, "maxTotal": 2400, "priority": "Medium" }
+    },
+    {
+      "name": "Bathroom grout deterioration",
+      "severity": "High",
+      "confidence": 91,
+      "location": "Wet area tile joints",
+      "imageKey": "bathroom",
+      "possibleCause": "Aging grout and repeated humidity exposure.",
+      "underlyingIssue": "Possible waterproofing risk if water has entered substrate.",
+      "recommendedAction": "Re-grout, replace silicone seals, and check adjacent cabinetry.",
+      "estimate": { "repairType": "Wet area reseal", "materials": ["Anti-mould grout", "Sanitary silicone", "Tile cleaner"], "labourCost": 1100, "materialCost": 520, "minTotal": 1500, "maxTotal": 3200, "priority": "High" }
+    },
+    {
+      "name": "Exterior sealant fatigue",
+      "severity": "High",
+      "confidence": 84,
+      "location": "Facade or balcony joint",
+      "imageKey": "villaExterior",
+      "possibleCause": "UV exposure and building movement at external joints.",
+      "underlyingIssue": "Possible rainwater ingress pathway if untreated.",
+      "recommendedAction": "Replace external sealant and verify balcony waterproofing.",
+      "estimate": { "repairType": "Exterior sealant replacement", "materials": ["Weatherproof sealant", "Backer rod", "Primer"], "labourCost": 4300, "materialCost": 1800, "minTotal": 5900, "maxTotal": 9800, "priority": "High" }
+    },
+    {
+      "name": "Service room moisture staining",
+      "severity": "Critical",
+      "confidence": 88,
+      "location": "Service cabinet or utility area",
+      "imageKey": "bathroom",
+      "possibleCause": "Condensation or small plumbing leak.",
+      "underlyingIssue": "Potential concealed leak and mould risk; certified inspection advised.",
+      "recommendedAction": "Run moisture meter check and plumbing pressure test.",
+      "estimate": { "repairType": "Leak trace and remediation", "materials": ["Moisture barrier", "Sealant", "Replacement fittings"], "labourCost": 5200, "materialCost": 2300, "minTotal": 7200, "maxTotal": 14500, "priority": "Critical" }
+    }
+  ],
+  "appraisalComparables": [
+    { "location": "Dubai Marina", "type": "Apartment", "pricePerSqft": 2020, "comparable": "Marina Gate / JBR waterfront stock", "marketSignal": "High liquidity and strong rental demand" },
+    { "location": "Downtown Dubai", "type": "Apartment", "pricePerSqft": 2380, "comparable": "Boulevard / Opera District apartments", "marketSignal": "Premium view and walkability uplift" },
+    { "location": "Palm Jumeirah", "type": "Villa", "pricePerSqft": 4100, "comparable": "Garden Home and Signature Villa stock", "marketSignal": "Scarce waterfront villa inventory" },
+    { "location": "Emirates Hills", "type": "Villa", "pricePerSqft": 2900, "comparable": "Large golf-facing villa plots", "marketSignal": "Condition-sensitive buyer pool" },
+    { "location": "Business Bay", "type": "Apartment", "pricePerSqft": 1850, "comparable": "Canal-side business district towers", "marketSignal": "Strong investor-led transaction activity" }
+  ],
+  "adminMetrics": {
+    "totalUsers": 1248,
+    "totalProperties": 3864,
+    "totalReports": 5710,
+    "monthlyRevenue": 284500,
+    "subscriptionMix": [
+      { "label": "Basic", "value": 44 },
+      { "label": "Professional", "value": 38 },
+      { "label": "Business", "value": 18 }
+    ],
+    "monthlyGrowth": [
+      { "label": "Oct", "users": 720, "reports": 810, "revenue": 118000 },
+      { "label": "Nov", "users": 830, "reports": 980, "revenue": 145000 },
+      { "label": "Dec", "users": 910, "reports": 1120, "revenue": 168000 },
+      { "label": "Jan", "users": 1030, "reports": 1390, "revenue": 206000 },
+      { "label": "Feb", "users": 1138, "reports": 1570, "revenue": 243000 },
+      { "label": "Mar", "users": 1248, "reports": 1840, "revenue": 284500 }
+    ],
+    "defectFrequency": [
+      { "label": "Grout / sealant", "value": 31 },
+      { "label": "Cracking", "value": 24 },
+      { "label": "Moisture", "value": 18 },
+      { "label": "Facade", "value": 15 },
+      { "label": "Fixtures", "value": 12 }
+    ],
+    "activeCustomers": [
+      { "name": "Palm District Homes", "reports": 182, "plan": "Business", "trend": "+18%" },
+      { "name": "Marina Private Portfolio", "reports": 74, "plan": "Professional", "trend": "+9%" },
+      { "name": "Downtown Lettings DXB", "reports": 61, "plan": "Business", "trend": "+12%" },
+      { "name": "Investor Home Checks", "reports": 48, "plan": "Professional", "trend": "+7%" },
+      { "name": "Jumeirah Asset Care", "reports": 44, "plan": "Business", "trend": "+14%" }
+    ]
+  }
+}
